@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="0dp"
+    android:layout_marginVertical="0dp"
+    app:cardCornerRadius="0dp"
+    app:cardElevation="0dp"
+    app:strokeWidth="0dp"
+    app:cardBackgroundColor="@android:color/transparent"
+    android:clickable="true"
+    android:focusable="true"
+    android:foreground="?attr/selectableItemBackground"
+    android:contentDescription="@null">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingVertical="12dp"
+        android:paddingEnd="16dp"
+        android:paddingStart="16dp">
+
+        <!-- Number Badge -->
+        <FrameLayout
+            android:id="@+id/serial_container"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:layout_alignParentStart="true"
+            android:layout_centerVertical="true">
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/bg_number_star_premium"
+                app:tint="@color/brand_primary"
+                android:alpha="0.1"/>
+
+            <TextView
+                android:id="@+id/tv_surah_number"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:text="1"
+                android:textColor="@color/brand_primary"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:fontFamily="sans-serif-medium"/>
+        </FrameLayout>
+
+        <!-- Middle content -->
+        <LinearLayout
+            android:id="@+id/contentRow"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_toEndOf="@id/serial_container"
+            android:layout_toStartOf="@+id/rightSection"
+            android:layout_centerVertical="true"
+            android:layout_marginStart="12dp"
+            android:orientation="vertical">
+
+            <!-- Surah Name -->
+            <TextView
+                android:id="@+id/tv_surah_Name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Al-Fatihah"
+                style="@style/TextBody"
+                android:textStyle="bold"
+                android:letterSpacing="-0.01"/>
+
+            <!-- Meaning -->
+            <TextView
+                android:id="@+id/tv_surah_meaning"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="The Opening"
+                style="@style/TextCaption"
+                android:layout_marginTop="1dp"/>
+
+            <!-- Tags row -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="8dp"
+                android:gravity="center_vertical">
+
+                <!-- Verses badge -->
+                <TextView
+                    android:id="@+id/tv_sura_verses"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="7 Ayats"
+                    android:textColor="?attr/colorOnSurfaceVariant"
+                    android:textSize="11sp"
+                    android:textStyle="bold"
+                    android:layout_marginEnd="@dimen/spacing_8"/>
+
+                <!-- Origin badge -->
+                <TextView
+                    android:id="@+id/tv_origin"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Meccan"
+                    android:textColor="@color/brand_accent"
+                    android:textSize="11sp"
+                    android:textStyle="bold"
+                    android:background="@android:color/transparent"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Right: Arabic name -->
+        <LinearLayout
+            android:id="@+id/rightSection"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:orientation="vertical"
+            android:gravity="center_horizontal">
+
+            <TextView
+                android:id="@+id/tv_surah_name_arabic"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="الفَاتِحَة"
+                android:textColor="@color/brand_primary"
+                android:textSize="20sp"
+                android:fontFamily="serif"
+                android:textStyle="bold"/>
+        </LinearLayout>
+
+    </RelativeLayout>
+</com.google.android.material.card.MaterialCardView>

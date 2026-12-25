@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+
+    <application
+        android:name=".Init"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Deenova">
+
+        <!-- Splash Activity -->
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.App.Starting">
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+        </activity>
+
+        <!-- Reminder Receiver for notifications -->
+        <receiver
+            android:name=".receivers.ZakatReminderReceiver"
+            android:enabled="true"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.aroet.deenalislam.zakat.REMINDER" />
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+            </intent-filter>
+        </receiver>
+
+        <!-- File Provider for sharing files -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="com.aroet.deenalislam.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+
+        <!-- Onboarding -->
+        <activity android:name=".OnboardingActivity" android:exported="false" />
+
+        <!-- Main Activity -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+
+        <activity android:name=".HadithListActivity" android:exported="false" />
+        <activity android:name=".HadithChapterActivity" android:exported="false" />
+        <activity android:name=".HadithSearchActivity" android:exported="false" />
+        <activity android:name=".HadithActivity" android:exported="false" />
+        <activity android:name=".IslamicCalendar" android:exported="false" />
+        <activity android:name=".ZakatCalculatorActivity" android:exported="false" />
+        <activity android:name=".DuaActivity" android:exported="false" />
+        <activity android:name=".DuaCategoryActivity" android:exported="false" />
+        <activity android:name=".AzkarModernActivity" android:exported="false" />
+        <activity android:name=".ChildrenName" android:exported="false" />
+        <activity android:name=".IslamicName" android:exported="false" />
+        <activity android:name=".QiblaCompass" android:exported="false" />
+        <activity android:name=".AsmaulHusnaActivity" android:exported="false" />
+        <activity android:name=".KalimaActivity" android:exported="false" />
+        <activity android:name=".Reading_surah_Activity" android:exported="false" />
+        <activity android:name=".AddHabitActivity" android:exported="false" />
+        <activity android:name=".HabitDetailActivity" android:exported="false" />
+
+        <!-- AdMob -->
+        <meta-data
+            android:name="com.google.android.gms.ads.APPLICATION_ID"
+            android:value="@string/admob_APP_ID" />
+
+        <!-- Firebase Messaging -->
+        <meta-data
+            android:name="com.google.firebase.messaging.default_notification_icon"
+            android:resource="@drawable/ic_notification_logo" />
+        <meta-data
+            android:name="com.google.firebase.messaging.default_notification_color"
+            android:resource="@color/brand_primary" />
+
+    
+        <activity android:name=".NamazGuideActivity" android:exported="false" />
+        <activity android:name=".HajjGuideActivity" android:exported="false" />
+        <activity android:name=".SaumGuideActivity" android:exported="false" />
+        <activity android:name=".PurityGuideActivity" android:exported="false" />
+        <activity android:name=".PrayerTimesActivity" android:exported="false" />
+        <activity android:name=".NamazPdfReaderActivity" android:exported="false" />
+
+        <service
+            android:name=".services.MyFirebaseMessagingService"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+            </intent-filter>
+        </service>
+
+        <receiver
+            android:name=".receivers.PrayerReminderReceiver"
+            android:enabled="true"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.aroet.deenalislam.PRAYER_ALARM" />
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+                <action android:name="android.intent.action.DATE_CHANGED" />
+                <action android:name="android.intent.action.TIME_SET" />
+                <action android:name="android.intent.action.LOCALE_CHANGED" />
+            </intent-filter>
+        </receiver>
+    </application>
+
+</manifest>

@@ -1,0 +1,120 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+
+    <!-- Scale (Daripalla) Foreground for Adaptive Icon -->
+    <!-- Scaled to fit in the 66dp center safe zone -->
+    <group
+        android:pivotX="256"
+        android:pivotY="256"
+        android:scaleX="0.65"
+        android:scaleY="0.65">
+
+        <!-- TOP FINIAL -->
+        <path
+            android:pathData="M256,82 m-15,0 a15,15 0,1 1,30,0 a15,15 0,1 1,-30,0"
+            android:fillColor="#D9B33F"/>
+        <path
+            android:pathData="M250,73 m-4,0 a4,4 0,1 1,8,0 a4,4 0,1 1,-8,0"
+            android:fillColor="#FFF0A8"/>
+        <path
+            android:pathData="M247,96 L265,96 L265,116 L247,116 Z"
+            android:fillColor="#B58A1B"/>
+        <path
+            android:pathData="M256,109 L273,126 L256,143 L239,126 Z"
+            android:fillColor="#D9B33F"/>
+        <path
+            android:pathData="M256,117 L264,126 L256,135 L248,126 Z"
+            android:fillColor="#FFF0A8"/>
+
+        <!-- CENTRAL PILLAR -->
+        <path
+            android:pathData="M230,139 L282,139 L274,153 L238,153 Z"
+            android:fillColor="#D9B33F"/>
+        <path
+            android:pathData="M239,150 L273,150 L273,357 L239,357 Z"
+            android:fillColor="#B58A1B"/>
+        <path
+            android:pathData="M244,153 L253,153 L253,354 L244,354 Z"
+            android:fillColor="#F1D56A"/>
+        <path
+            android:pathData="M266,153 L273,153 L273,357 L266,357 Z"
+            android:fillColor="#765B15"/>
+
+        <!-- BALANCE BEAM -->
+        <path
+            android:pathData="M100,191 C154,165 204,162 256,169 C308,162 358,165 412,191"
+            android:strokeWidth="17"
+            android:strokeColor="#C9A227"
+            android:fillColor="#00000000"
+            android:strokeLineCap="round"/>
+        <path
+            android:pathData="M106,186 C157,166 207,164 256,170 C305,164 355,166 406,186"
+            android:strokeWidth="4"
+            android:strokeColor="#F5DB75"
+            android:fillColor="#00000000"
+            android:strokeLineCap="round"/>
+
+        <!-- LEFT HANGING POINT & CHAIN -->
+        <path
+            android:pathData="M103,202 m-9,0 a9,9 0,1 1,18,0 a9,9 0,1 1,-18,0"
+            android:fillColor="#E4C65B"/>
+        <path
+            android:pathData="M103,211 L76,314"
+            android:strokeWidth="6"
+            android:strokeColor="#C9A227"
+            android:fillColor="#00000000"
+            android:strokeLineCap="round"/>
+        <path
+            android:pathData="M103,211 L130,314"
+            android:strokeWidth="6"
+            android:strokeColor="#C9A227"
+            android:fillColor="#00000000"
+            android:strokeLineCap="round"/>
+
+        <!-- RIGHT HANGING POINT & CHAIN -->
+        <path
+            android:pathData="M409,202 m-9,0 a9,9 0,1 1,18,0 a9,9 0,1 1,-18,0"
+            android:fillColor="#E4C65B"/>
+        <path
+            android:pathData="M409,211 L382,314"
+            android:strokeWidth="6"
+            android:strokeColor="#C9A227"
+            android:fillColor="#00000000"
+            android:strokeLineCap="round"/>
+        <path
+            android:pathData="M409,211 L436,314"
+            android:strokeWidth="6"
+            android:strokeColor="#C9A227"
+            android:fillColor="#00000000"
+            android:strokeLineCap="round"/>
+
+        <!-- LEFT PAN -->
+        <path
+            android:pathData="M60,315 C77,307 129,307 146,315 L138,329 C116,337 90,337 68,329 Z"
+            android:fillColor="#D9B33F"/>
+        <path
+            android:pathData="M68,328 C73,350 88,363 103,363 C118,363 133,350 138,328 C118,337 88,337 68,328 Z"
+            android:fillColor="#A97D16"/>
+
+        <!-- RIGHT PAN -->
+        <path
+            android:pathData="M366,315 C383,307 435,307 452,315 L444,329 C422,337 396,337 374,329 Z"
+            android:fillColor="#D9B33F"/>
+        <path
+            android:pathData="M374,328 C379,350 394,363 409,363 C424,363 439,350 444,328 C424,337 394,337 374,328 Z"
+            android:fillColor="#A97D16"/>
+
+        <!-- CENTRAL JOINT -->
+        <path
+            android:pathData="M256,151 m-17,0 a17,17 0,1 1,34,0 a17,17 0,1 1,-34,0"
+            android:fillColor="#C9A227"/>
+        <path
+            android:pathData="M256,143 m-6,0 a6,6 0,1 1,12,0 a6,6 0,1 1,-12,0"
+            android:fillColor="#FFF0A8"/>
+
+    </group>
+
+</vector>

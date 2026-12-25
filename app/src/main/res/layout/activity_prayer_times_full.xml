@@ -1,0 +1,333 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/ptRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/colorBackground"
+    android:orientation="vertical">
+
+    <FrameLayout
+        android:id="@+id/ptHeader"
+        android:layout_width="match_parent"
+        android:layout_height="306dp"
+        android:background="@color/colorSurface">
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="300dp">
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="220dp"
+                android:background="@drawable/bg_prayer_hero_shape"
+                android:clipToOutline="true">
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:contentDescription="Mosque at sunset"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/prayer_times_hero" />
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@drawable/bg_prayer_hero_overlay" />
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_gravity="top"
+                    android:background="@drawable/bg_prayer_hero_top_overlay" />
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:gravity="bottom"
+                    android:orientation="vertical"
+                    android:paddingHorizontal="20dp"
+                    android:paddingBottom="36dp">
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+                        <ImageView
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:layout_marginEnd="8dp"
+                            android:src="@drawable/ic_location"
+                            app:tint="#F8C45B" />
+                        <TextView
+                            android:id="@+id/ptLocation"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:ellipsize="end"
+                            android:maxLines="1"
+                            android:text="Dhaka, Bangladesh"
+                            android:textColor="@color/white"
+                            android:textSize="19sp"
+                            android:textStyle="bold" />
+                    </LinearLayout>
+                    <LinearLayout
+                        android:id="@+id/ptDateCard"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="7dp"
+                        android:gravity="center_vertical"
+                        android:minHeight="25dp"
+                        android:orientation="horizontal">
+                        <ImageView
+                            android:layout_width="18dp"
+                            android:layout_height="18dp"
+                            android:layout_marginStart="28dp"
+                            android:layout_marginEnd="10dp"
+                            android:src="@drawable/ic_calendar"
+                            app:tint="#F8C45B" />
+                        <TextView
+                            android:id="@+id/ptDate"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:ellipsize="end"
+                            android:includeFontPadding="false"
+                            android:maxLines="1"
+                            android:text="Monday, January 1, 2026"
+                            android:textColor="#F5F7F6"
+                            android:textSize="13sp"
+                            android:textStyle="bold" />
+                        <View
+                            android:layout_width="1dp"
+                            android:layout_height="22dp"
+                            android:layout_marginHorizontal="8dp"
+                            android:background="#66F8C45B" />
+                        <TextView
+                            android:id="@+id/ptHijriDate"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:ellipsize="end"
+                            android:gravity="end|center_vertical"
+                            android:includeFontPadding="false"
+                            android:maxLines="1"
+                            android:text="1447 AH"
+                            android:textColor="#F8C45B"
+                            android:textSize="12sp"
+                            android:textStyle="bold" />
+                    </LinearLayout>
+                </LinearLayout>
+            </FrameLayout>
+
+            <LinearLayout
+                android:id="@+id/ptNextPrayerPanel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="bottom"
+                android:layout_marginHorizontal="16dp"
+                android:background="@drawable/bg_prayer_next_card"
+                android:elevation="3dp"
+                android:gravity="center_vertical"
+                android:minHeight="106dp"
+                android:orientation="horizontal"
+                android:paddingHorizontal="18dp"
+                android:paddingVertical="14dp">
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Next Prayer"
+                    android:textColor="@color/brand_primary_dark"
+                    android:textSize="11sp"
+                    android:textStyle="bold" />
+                <TextView
+                    android:id="@+id/ptNextPrayerName"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="Fajr"
+                    android:textColor="@color/brand_primary_dark"
+                    android:textSize="24sp"
+                    android:textStyle="bold" />
+                <TextView
+                    android:id="@+id/ptNextPrayerCountdown"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="3dp"
+                    android:text="Next prayer in 00:00:00"
+                    android:textColor="#3E6255"
+                    android:textSize="12sp" />
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center_horizontal"
+                android:orientation="vertical">
+                <ImageView
+                    android:layout_width="52dp"
+                    android:layout_height="52dp"
+                    android:layout_marginBottom="6dp"
+                    android:background="@drawable/bg_prayer_next_icon"
+                    android:padding="12dp"
+                    android:src="@drawable/ic_prayer_mosque"
+                    app:tint="@color/brand_accent" />
+                <TextView
+                    android:id="@+id/ptNextPrayerTime"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="--:--"
+                    android:textColor="@color/brand_primary_dark"
+                    android:textSize="17sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+            </LinearLayout>
+        </FrameLayout>
+
+        <LinearLayout
+            android:id="@+id/ptToolbarOverlay"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:layout_gravity="top"
+            android:background="@android:color/transparent"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+            <ImageView
+                android:id="@+id/ptBtnBack"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_marginStart="12dp"
+                android:background="@drawable/bg_prayer_toolbar_button"
+                android:contentDescription="Back"
+                android:padding="9dp"
+                android:src="@drawable/ic_arrow_back"
+                app:tint="@color/white" />
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_weight="1"
+                android:fontFamily="sans-serif-medium"
+                android:text="Prayer Times"
+                android:textColor="@color/white"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+            <ImageView
+                android:id="@+id/ptRefresh"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_marginEnd="12dp"
+                android:background="@drawable/bg_prayer_toolbar_button"
+                android:contentDescription="Refresh prayer times"
+                android:padding="10dp"
+                android:src="@drawable/ic_refresh"
+                app:tint="@color/white" />
+        </LinearLayout>
+    </FrameLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:overScrollMode="never">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="20dp">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="20dp"
+                android:layout_marginTop="18dp"
+                android:layout_marginBottom="8dp"
+                android:fontFamily="sans-serif-medium"
+                android:text="Today's Prayer Times"
+                android:textColor="?attr/colorOnSurface"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <LinearLayout android:id="@+id/ptRowTahajjud" android:layout_width="match_parent" android:layout_height="72dp" android:background="@drawable/bg_prayer_row_edge" android:gravity="center_vertical" android:orientation="horizontal" android:paddingHorizontal="20dp">
+                <ImageView android:id="@+id/ivTahajjud" android:layout_width="34dp" android:layout_height="34dp" android:background="@drawable/bg_prayer_icon_circle" android:padding="7dp" android:src="@drawable/ic_crescent" app:tint="@color/brand_accent" />
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="14dp" android:layout_weight="1" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Tahajjud" android:textColor="?attr/colorOnSurface" android:textSize="15sp" android:textStyle="bold" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Last third of the night" android:textColor="@color/text_muted" android:textSize="11sp" />
+                </LinearLayout>
+                <TextView android:id="@+id/ptTahajjudTime" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="--:--" android:textColor="@color/brand_accent" android:textSize="15sp" android:textStyle="bold" />
+            </LinearLayout>
+
+            <LinearLayout android:id="@+id/ptRowFajr" android:layout_width="match_parent" android:layout_height="78dp" android:background="@drawable/bg_prayer_row_edge" android:gravity="center_vertical" android:orientation="horizontal" android:paddingHorizontal="20dp">
+                <ImageView android:id="@+id/ivFajr" android:layout_width="34dp" android:layout_height="34dp" android:background="@drawable/bg_prayer_icon_circle" android:padding="7dp" android:src="@drawable/ic_prayer_fajr" app:tint="@color/brand_primary" />
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="14dp" android:layout_weight="1" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Fajr" android:textColor="?attr/colorOnSurface" android:textSize="15sp" android:textStyle="bold" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Dawn prayer" android:textColor="@color/text_muted" android:textSize="11sp" />
+                </LinearLayout>
+                <TextView android:id="@+id/ptFajrTime" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="--:--" android:textColor="@color/brand_primary" android:textSize="17sp" android:textStyle="bold" />
+            </LinearLayout>
+
+            <LinearLayout android:id="@+id/ptRowSunrise" android:layout_width="match_parent" android:layout_height="58dp" android:background="@drawable/bg_prayer_row_edge" android:gravity="center_vertical" android:orientation="horizontal" android:paddingHorizontal="20dp">
+                <ImageView android:id="@+id/ivSunrise" android:layout_width="34dp" android:layout_height="34dp" android:background="@drawable/bg_prayer_icon_circle" android:padding="7dp" android:src="@drawable/ic_prayer_sun_partial" app:tint="@color/brand_accent" />
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="14dp" android:layout_weight="1" android:text="Sunrise" android:textColor="?attr/colorOnSurface" android:textSize="14sp" android:textStyle="bold" />
+                <TextView android:id="@+id/ptSunriseTime" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="--:--" android:textColor="@color/brand_accent" android:textSize="15sp" android:textStyle="bold" />
+            </LinearLayout>
+
+            <LinearLayout android:id="@+id/ptRowIshraq" android:layout_width="match_parent" android:layout_height="58dp" android:background="@drawable/bg_prayer_row_edge" android:gravity="center_vertical" android:orientation="horizontal" android:paddingHorizontal="20dp">
+                <ImageView android:id="@+id/ivIshraq" android:layout_width="34dp" android:layout_height="34dp" android:background="@drawable/bg_prayer_icon_circle" android:padding="7dp" android:src="@drawable/ic_prayer_sun_partial" app:tint="@color/brand_accent" />
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="14dp" android:layout_weight="1" android:text="Ishraq" android:textColor="?attr/colorOnSurface" android:textSize="14sp" android:textStyle="bold" />
+                <TextView android:id="@+id/ptIshraqTime" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="--:--" android:textColor="@color/brand_accent" android:textSize="15sp" android:textStyle="bold" />
+            </LinearLayout>
+
+            <LinearLayout android:id="@+id/ptRowDhuhr" android:layout_width="match_parent" android:layout_height="78dp" android:background="@drawable/bg_prayer_row_edge" android:gravity="center_vertical" android:orientation="horizontal" android:paddingHorizontal="20dp">
+                <ImageView android:id="@+id/ivDhuhr" android:layout_width="34dp" android:layout_height="34dp" android:background="@drawable/bg_prayer_icon_circle" android:padding="7dp" android:src="@drawable/ic_prayer_sun_full" app:tint="@color/brand_primary" />
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="14dp" android:layout_weight="1" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Dhuhr" android:textColor="?attr/colorOnSurface" android:textSize="15sp" android:textStyle="bold" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Midday prayer" android:textColor="@color/text_muted" android:textSize="11sp" />
+                </LinearLayout>
+                <TextView android:id="@+id/ptDhuhrTime" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="--:--" android:textColor="@color/brand_primary" android:textSize="17sp" android:textStyle="bold" />
+            </LinearLayout>
+
+            <LinearLayout android:id="@+id/ptRowAsr" android:layout_width="match_parent" android:layout_height="78dp" android:background="@drawable/bg_prayer_row_edge" android:gravity="center_vertical" android:orientation="horizontal" android:paddingHorizontal="20dp">
+                <ImageView android:id="@+id/ivAsr" android:layout_width="34dp" android:layout_height="34dp" android:background="@drawable/bg_prayer_icon_circle" android:padding="7dp" android:src="@drawable/ic_prayer_sun_full" app:tint="@color/brand_primary" />
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="14dp" android:layout_weight="1" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Asr" android:textColor="?attr/colorOnSurface" android:textSize="15sp" android:textStyle="bold" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Afternoon prayer" android:textColor="@color/text_muted" android:textSize="11sp" />
+                </LinearLayout>
+                <TextView android:id="@+id/ptAsrTime" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="--:--" android:textColor="@color/brand_primary" android:textSize="17sp" android:textStyle="bold" />
+            </LinearLayout>
+
+            <LinearLayout android:id="@+id/ptRowForbidden" android:layout_width="match_parent" android:layout_height="58dp" android:background="@drawable/bg_prayer_row_edge" android:gravity="center_vertical" android:orientation="horizontal" android:paddingHorizontal="20dp">
+                <ImageView android:id="@+id/ivForbidden" android:layout_width="34dp" android:layout_height="34dp" android:background="@drawable/bg_prayer_icon_circle" android:padding="7dp" android:src="@drawable/ic_prayer_forbidden" app:tint="@color/colorError" />
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="14dp" android:layout_weight="1" android:text="Forbidden prayer time" android:textColor="?attr/colorOnSurface" android:textSize="14sp" android:textStyle="bold" />
+                <TextView android:id="@+id/ptForbiddenTime" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="--:--" android:textColor="@color/colorError" android:textSize="13sp" android:textStyle="bold" />
+            </LinearLayout>
+
+            <LinearLayout android:id="@+id/ptRowMaghrib" android:layout_width="match_parent" android:layout_height="78dp" android:background="@drawable/bg_prayer_row_edge" android:gravity="center_vertical" android:orientation="horizontal" android:paddingHorizontal="20dp">
+                <ImageView android:id="@+id/ivMaghrib" android:layout_width="34dp" android:layout_height="34dp" android:background="@drawable/bg_prayer_icon_circle" android:padding="7dp" android:src="@drawable/ic_prayer_sun_partial" app:tint="@color/brand_primary" />
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="14dp" android:layout_weight="1" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Maghrib" android:textColor="?attr/colorOnSurface" android:textSize="15sp" android:textStyle="bold" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Sunset prayer" android:textColor="@color/text_muted" android:textSize="11sp" />
+                </LinearLayout>
+                <TextView android:id="@+id/ptMaghribTime" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="--:--" android:textColor="@color/brand_primary" android:textSize="17sp" android:textStyle="bold" />
+            </LinearLayout>
+
+            <LinearLayout android:id="@+id/ptRowIsha" android:layout_width="match_parent" android:layout_height="78dp" android:background="@drawable/bg_prayer_row_edge" android:gravity="center_vertical" android:orientation="horizontal" android:paddingHorizontal="20dp">
+                <ImageView android:id="@+id/ivIsha" android:layout_width="34dp" android:layout_height="34dp" android:background="@drawable/bg_prayer_icon_circle" android:padding="7dp" android:src="@drawable/ic_prayer_moon" app:tint="@color/brand_primary" />
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="14dp" android:layout_weight="1" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Isha" android:textColor="?attr/colorOnSurface" android:textSize="15sp" android:textStyle="bold" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Night prayer" android:textColor="@color/text_muted" android:textSize="11sp" />
+                </LinearLayout>
+                <TextView android:id="@+id/ptIshaTime" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="--:--" android:textColor="@color/brand_primary" android:textSize="17sp" android:textStyle="bold" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <LinearLayout
+        android:id="@+id/AdlayoutBannerContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/colorBackground"
+        android:gravity="center"
+        android:minHeight="50dp"
+        android:orientation="vertical"
+        android:visibility="gone" />
+</LinearLayout>

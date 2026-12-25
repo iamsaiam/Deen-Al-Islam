@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="8dp"
+    android:layout_marginVertical="5dp"
+    app:cardBackgroundColor="?attr/colorSurface"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="1dp">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="?attr/selectableItemBackground"
+        android:minHeight="70dp"
+        android:paddingHorizontal="16dp"
+        android:paddingVertical="12dp">
+
+        <View
+            android:id="@+id/iconBg"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_centerVertical="true"
+            android:background="@drawable/bg_arabic_name_capsule"
+            android:alpha="0.5" />
+
+        <ImageView
+            android:id="@+id/ic1"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:layout_centerInParent="false"
+            android:layout_alignStart="@id/iconBg"
+            android:layout_alignTop="@id/iconBg"
+            android:layout_alignEnd="@id/iconBg"
+            android:layout_alignBottom="@id/iconBg"
+            android:padding="2dp"
+            android:src="@drawable/ic_bookmark"
+            app:tint="?attr/colorPrimary" />
+
+        <TextView
+            android:id="@+id/title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_centerVertical="true"
+            android:layout_marginHorizontal="16dp"
+            android:layout_toEndOf="@id/iconBg"
+            android:layout_toStartOf="@id/icArrow"
+            android:text="ইসলামে নামকরণের তাৎপর্য ও গুরুত্ব"
+            android:textColor="?attr/colorOnSurface"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:maxLines="2"
+            android:ellipsize="end" />
+
+        <ImageView
+            android:id="@+id/icArrow"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:src="@drawable/ic_arrow_right"
+            app:tint="?attr/colorOnSurfaceVariant" />
+
+    </RelativeLayout>
+</androidx.cardview.widget.CardView>

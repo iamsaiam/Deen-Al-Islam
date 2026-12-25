@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/colorBackground">
+
+    <!-- Top Bar -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:background="?attr/colorSurface"
+        android:padding="10dp"
+        android:elevation="1dp">
+
+        <!-- Back -->
+        <ImageView
+            android:id="@+id/btnBack"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/ic_arrow_back"
+            android:layout_centerVertical="true"
+            app:tint="?attr/colorOnSurface"/>
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Hadith"
+            android:textColor="?attr/colorOnSurface"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_toEndOf="@id/btnBack"
+            android:layout_marginStart="12dp"
+            android:layout_centerVertical="true"/>
+
+        <!-- TOGGLE ICON (IMPORTANT) -->
+        <ImageView
+            android:id="@+id/btnToggle"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/ic_grid"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            app:tint="?attr/colorOnSurface"/>
+    </RelativeLayout>
+
+    <!-- LIST -->
+    <ListView
+        android:id="@+id/listHadith"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:divider="@null"
+        android:dividerHeight="0dp"
+        android:layoutAnimation="@anim/layout_animation_fall_down"
+        android:paddingTop="8dp"
+        android:paddingBottom="16dp"
+        android:clipToPadding="false"
+        android:background="@color/colorBackground"
+        android:visibility="visible"/>
+
+    <!-- GRID -->
+    <GridView
+        android:id="@+id/gridHadith"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:numColumns="2"
+        android:verticalSpacing="4dp"
+        android:horizontalSpacing="4dp"
+        android:padding="8dp"
+        android:background="@color/colorBackground"
+        android:layoutAnimation="@anim/layout_animation_fall_down"
+        android:visibility="gone"/>
+</LinearLayout>

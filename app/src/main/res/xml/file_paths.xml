@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+╔════════════════════════════════════════════════════════════════════╗
+║         FILE PATHS - FILE PROVIDER CONFIGURATION                  ║
+║  Create this file at: res/xml/file_paths.xml                      ║
+╚════════════════════════════════════════════════════════════════════╝
+-->
+
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- External files directory for sharing PDFs and reports -->
+    <external-files-path
+        name="external_files"
+        path="." />
+
+    <!-- Cache directory -->
+    <cache-path
+        name="cache"
+        path="." />
+
+    <!-- External cache directory -->
+    <external-cache-path
+        name="external_cache"
+        path="." />
+</paths>

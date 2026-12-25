@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/colorBackground">
+
+    <LinearLayout
+        android:id="@+id/settingsHeader"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_zakat_header_premium"
+        android:orientation="vertical"
+        android:paddingHorizontal="20dp"
+        android:paddingTop="20dp"
+        android:paddingBottom="36dp">
+        <TextView android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="SETTINGS"
+            android:textColor="@color/brand_accent"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:textAllCaps="true"
+            android:letterSpacing="0.1"/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/deen_al_islam"
+            android:textColor="@color/white"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginTop="4dp"/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Customize your Islamic experience"
+            android:textColor="#D9E9DF"
+            android:textSize="13sp"
+            android:layout_marginTop="4dp"
+            android:alpha="0.9"/>
+    </LinearLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:paddingHorizontal="16dp"
+        android:paddingTop="18dp"
+        android:paddingBottom="24dp"
+        android:clipToPadding="false"
+        android:overScrollMode="never">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Premium -->
+            <TextView android:id="@+id/tvPremiumHeader" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="PREMIUM" android:textColor="@color/brand_accent" android:textSize="11sp"
+                android:textStyle="bold" android:letterSpacing="0.12" android:layout_marginBottom="8dp"/>
+
+            <LinearLayout android:id="@+id/itemPremium" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:background="@android:color/transparent"
+                android:padding="0dp" android:layout_marginBottom="20dp">
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="64dp"
+                    android:orientation="horizontal" android:gravity="center_vertical" android:padding="12dp"
+                    android:background="?attr/selectableItemBackground">
+                    <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_star_islamic" app:tint="@color/brand_accent"/>
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="16dp" android:orientation="vertical">
+                        <TextView android:id="@+id/tvPremiumTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Premium Features" style="@style/TextBody" android:textStyle="bold" android:textColor="@color/brand_accent"/>
+                        <TextView android:id="@+id/tvPremiumDesc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Ad-free experience and more — coming soon" style="@style/TextCaption" android:textColor="?attr/colorOnSurfaceVariant"/>
+                    </LinearLayout>
+                    <ImageView android:id="@+id/ivPremiumArrow" android:layout_width="16dp" android:layout_height="16dp" android:src="@drawable/ic_arrow_right" app:tint="@color/brand_accent"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Notifications -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="NOTIFICATIONS" android:textColor="?attr/colorPrimary" android:textSize="11sp"
+                android:textStyle="bold" android:letterSpacing="0.12" android:layout_marginBottom="8dp"/>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:background="@android:color/transparent"
+                android:padding="0dp" android:layout_marginBottom="20dp">
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="56dp"
+                    android:orientation="horizontal" android:gravity="center_vertical" android:padding="12dp">
+                    <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_prayer_alert" app:tint="?attr/colorPrimary"/>
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="16dp" android:text="Prayer Alerts" style="@style/TextBody" android:textStyle="bold" android:textColor="?attr/colorOnSurface"/>
+                    <Switch android:id="@+id/switchPrayerAlert" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:thumbTint="@color/brand_accent" android:trackTint="@color/brand_primary_soft"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- App Settings -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="PREFERENCES" android:textColor="?attr/colorPrimary" android:textSize="11sp"
+                android:textStyle="bold" android:letterSpacing="0.12" android:layout_marginBottom="8dp"/>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:background="@android:color/transparent"
+                android:padding="0dp" android:layout_marginBottom="20dp">
+
+                <!-- Tasbih Vibrate Switch -->
+                <LinearLayout
+                    android:layout_width="match_parent" android:layout_height="56dp"
+                    android:orientation="horizontal" android:gravity="center_vertical" android:padding="12dp">
+                    <ImageView android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:src="@drawable/ic_tasbih"
+                        app:tint="?attr/colorPrimary"/>
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:layout_marginStart="16dp"
+                        android:orientation="vertical">
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Tasbih Vibration"
+                            style="@style/TextBody"
+                            android:textStyle="bold"
+                            android:textColor="?attr/colorOnSurface"/>
+                    </LinearLayout>
+                    <Switch android:id="@+id/switchTasbihVibrate"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:checked="true"
+                        android:thumbTint="@color/brand_accent"
+                        android:trackTint="@color/brand_primary_soft"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Legal -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="PRIVACY &amp; ABOUT" android:textColor="?attr/colorPrimary" android:textSize="11sp"
+                android:textStyle="bold" android:letterSpacing="0.12" android:layout_marginBottom="8dp"/>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:background="@android:color/transparent"
+                android:padding="0dp" android:layout_marginBottom="24dp">
+
+                <LinearLayout android:id="@+id/itemPrivacy" android:layout_width="match_parent" android:layout_height="56dp"
+                    android:orientation="horizontal" android:gravity="center_vertical" android:padding="12dp"
+                    android:background="?attr/selectableItemBackground">
+                    <ImageView android:layout_width="18dp" android:layout_height="18dp" android:src="@drawable/ic_arrow_right" app:tint="?attr/colorPrimary"/>
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="16dp" android:text="@string/privacy_policy" style="@style/TextBody" android:textColor="?attr/colorOnSurface"/>
+                </LinearLayout>
+
+                <View android:id="@+id/viewPrivacyDivider" android:layout_width="match_parent" android:layout_height="1dp" android:background="?attr/colorOutline" android:layout_marginHorizontal="12dp" android:visibility="gone"/>
+
+                <LinearLayout android:id="@+id/itemPrivacySettings" android:layout_width="match_parent" android:layout_height="56dp"
+                    android:orientation="horizontal" android:gravity="center_vertical" android:padding="12dp"
+                    android:background="?attr/selectableItemBackground"
+                    android:visibility="gone">
+                    <ImageView android:layout_width="18dp" android:layout_height="18dp" android:src="@drawable/ic_arrow_right" app:tint="?attr/colorPrimary"/>
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="16dp" android:text="Privacy Settings" style="@style/TextBody" android:textColor="?attr/colorOnSurface"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Footer Info -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:gravity="center">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/deen_al_islam"
+                    android:textColor="?attr/colorPrimary"
+                    android:textSize="18sp"
+                    android:textStyle="bold"/>
+                <TextView
+                    android:id="@+id/tvAppVersion"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    style="@style/TextCaption"
+                    android:layout_marginTop="4dp"
+                    android:textColor="?attr/colorOnSurfaceVariant"/>
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

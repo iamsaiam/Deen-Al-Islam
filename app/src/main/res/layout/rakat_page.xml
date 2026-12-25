@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <!-- MAIN TABLE CARD -->
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardCornerRadius="20dp"
+        app:cardElevation="2dp"
+        app:strokeWidth="1dp"
+        app:strokeColor="?attr/colorOutlineVariant"
+        app:cardBackgroundColor="?attr/colorSurface">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- TABLE HEADER -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:paddingBottom="12dp"
+                android:gravity="center_vertical">
+
+                <TextView
+                    android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="PRAYER NAME"
+                    android:textSize="10sp"
+                    android:letterSpacing="0.1"
+                    android:fontFamily="sans-serif-black"
+                    android:textColor="?attr/colorOnSurfaceVariant"
+                    android:textAllCaps="true"/>
+
+                <TextView
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="RAKAT BREAKDOWN"
+                    android:textSize="10sp"
+                    android:letterSpacing="0.1"
+                    android:fontFamily="sans-serif-black"
+                    android:textColor="?attr/colorOnSurfaceVariant"
+                    android:textAllCaps="true"/>
+            </LinearLayout>
+
+            <!-- FAJR -->
+            <LinearLayout style="@style/RakatRowStyle">
+                <com.google.android.material.imageview.ShapeableImageView
+                    android:layout_width="32dp" android:layout_height="32dp"
+                    android:src="@drawable/bg_fajr" app:shapeAppearanceOverlay="@style/CircleImage"
+                    android:scaleType="centerCrop"/>
+                <TextView style="@style/RakatNameStyle" android:text="Fajr" />
+                <TextView style="@style/RakatCircle.Sunnat_Mukadda" android:text="2" />
+                <TextView style="@style/RakatCircle.Farz" android:text="2" />
+            </LinearLayout>
+
+            <View style="@style/Divider" android:alpha="0.5"/>
+
+            <!-- DHUHR -->
+            <LinearLayout style="@style/RakatRowStyle">
+                <com.google.android.material.imageview.ShapeableImageView
+                    android:layout_width="32dp" android:layout_height="32dp"
+                    android:src="@drawable/bg_dhuhr" app:shapeAppearanceOverlay="@style/CircleImage"
+                    android:scaleType="centerCrop"/>
+                <TextView style="@style/RakatNameStyle" android:text="Dhuhr" />
+                <TextView style="@style/RakatCircle.Sunnat_Mukadda" android:text="4" />
+                <TextView style="@style/RakatCircle.Farz" android:text="4" />
+                <TextView style="@style/RakatCircle.Sunnat_Mukadda" android:text="2" />
+                <TextView style="@style/RakatCircle.Nafl" android:text="2" />
+            </LinearLayout>
+
+            <View style="@style/Divider" android:alpha="0.5"/>
+
+            <!-- ASR -->
+            <LinearLayout style="@style/RakatRowStyle">
+                <com.google.android.material.imageview.ShapeableImageView
+                    android:layout_width="32dp" android:layout_height="32dp"
+                    android:src="@drawable/bg_asr" app:shapeAppearanceOverlay="@style/CircleImage"
+                    android:scaleType="centerCrop"/>
+                <TextView style="@style/RakatNameStyle" android:text="Asr" />
+                <TextView style="@style/RakatCircle.Sunnat_Gayere_Mukadda" android:text="4" />
+                <TextView style="@style/RakatCircle.Farz" android:text="4" />
+            </LinearLayout>
+
+            <View style="@style/Divider" android:alpha="0.5"/>
+
+            <!-- MAGHRIB -->
+            <LinearLayout style="@style/RakatRowStyle">
+                <com.google.android.material.imageview.ShapeableImageView
+                    android:layout_width="32dp" android:layout_height="32dp"
+                    android:src="@drawable/bg_maghrib" app:shapeAppearanceOverlay="@style/CircleImage"
+                    android:scaleType="centerCrop"/>
+                <TextView style="@style/RakatNameStyle" android:text="Maghrib" />
+                <TextView style="@style/RakatCircle.Farz" android:text="3" />
+                <TextView style="@style/RakatCircle.Sunnat_Mukadda" android:text="2" />
+                <TextView style="@style/RakatCircle.Nafl" android:text="2" />
+            </LinearLayout>
+
+            <View style="@style/Divider" android:alpha="0.5"/>
+
+            <!-- ISHA -->
+            <LinearLayout style="@style/RakatRowStyle">
+                <com.google.android.material.imageview.ShapeableImageView
+                    android:layout_width="32dp" android:layout_height="32dp"
+                    android:src="@drawable/bg_isha" app:shapeAppearanceOverlay="@style/CircleImage"
+                    android:scaleType="centerCrop"/>
+                <TextView style="@style/RakatNameStyle" android:text="Isha" />
+                <TextView style="@style/RakatCircle.Sunnat_Gayere_Mukadda" android:text="4" />
+                <TextView style="@style/RakatCircle.Farz" android:text="4" />
+                <TextView style="@style/RakatCircle.Sunnat_Mukadda" android:text="2" />
+                <TextView style="@style/RakatCircle.Nafl" android:text="2" />
+                <TextView style="@style/RakatCircle.Wazib" android:text="3" />
+                <TextView style="@style/RakatCircle.Nafl" android:text="2" />
+            </LinearLayout>
+
+            <View style="@style/Divider" android:alpha="0.5"/>
+
+            <!-- JUMMA -->
+            <LinearLayout style="@style/RakatRowStyle">
+                <com.google.android.material.imageview.ShapeableImageView
+                    android:layout_width="32dp" android:layout_height="32dp"
+                    android:src="@drawable/bg_dhuhr" app:shapeAppearanceOverlay="@style/CircleImage"
+                    android:scaleType="centerCrop"/>
+                <TextView style="@style/RakatNameStyle" android:text="Jummu'ah" />
+                <TextView style="@style/RakatCircle.Sunnat_Mukadda" android:text="4" />
+                <TextView style="@style/RakatCircle.Farz" android:text="2" />
+                <TextView style="@style/RakatCircle.Sunnat_Mukadda" android:text="4" />
+                <TextView style="@style/RakatCircle.Nafl" android:text="2" />
+            </LinearLayout>
+
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- LEGEND SECTION -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Reference Guide"
+        android:textColor="?attr/colorOnSurface"
+        android:textSize="16sp"
+        android:fontFamily="sans-serif-bold"
+        android:layout_marginTop="24dp"
+        android:layout_marginStart="4dp"
+        android:layout_marginBottom="12dp"/>
+
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardCornerRadius="20dp"
+        app:cardElevation="0dp"
+        app:strokeWidth="1dp"
+        app:strokeColor="?attr/colorOutlineVariant"
+        app:cardBackgroundColor="?attr/colorSurface"
+        android:layout_marginBottom="32dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <LinearLayout style="@style/LegendRowStyle">
+                <TextView style="@style/LegendIconStyle" android:backgroundTint="@color/colorError" android:text="FARD" />
+                <TextView style="@style/LegendTextStyle" android:text="Compulsory Prayer" />
+            </LinearLayout>
+
+            <LinearLayout style="@style/LegendRowStyle">
+                <TextView style="@style/LegendIconStyle" android:backgroundTint="?attr/colorTertiary" android:text="WAJIB" />
+                <TextView style="@style/LegendTextStyle" android:text="Necessary Prayer" />
+            </LinearLayout>
+
+            <LinearLayout style="@style/LegendRowStyle">
+                <TextView style="@style/LegendIconStyle" android:backgroundTint="#3DDC84" android:text="SUN:M" />
+                <TextView style="@style/LegendTextStyle" android:text="Emphasized Sunnah" />
+            </LinearLayout>
+
+            <LinearLayout style="@style/LegendRowStyle">
+                <TextView style="@style/LegendIconStyle" android:backgroundTint="#4FC3F7" android:text="SUN:G" />
+                <TextView style="@style/LegendTextStyle" android:text="Non-Emphasized Sunnah" />
+            </LinearLayout>
+
+            <LinearLayout style="@style/LegendRowStyle">
+                <TextView style="@style/LegendIconStyle" android:backgroundTint="#B388FF" android:text="NAFL" />
+                <TextView style="@style/LegendTextStyle" android:text="Voluntary Prayer" />
+            </LinearLayout>
+
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+</LinearLayout>

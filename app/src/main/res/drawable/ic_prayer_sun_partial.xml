@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="16dp"
+    android:height="16dp"
+    android:viewportWidth="16"
+    android:viewportHeight="16">
+
+    <!-- Horizon line -->
+    <path
+        android:pathData="M1,10 L15,10"
+        android:strokeColor="#C9A84C"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:fillColor="@android:color/transparent"/>
+
+    <!-- Sun semicircle (above horizon) -->
+    <path
+        android:pathData="M3.5,10 A4.5,4.5 0 0,1 12.5,10 Z"
+        android:fillColor="#C9A84C"/>
+
+    <!-- Sun rays -->
+    <!-- Top -->
+    <path
+        android:pathData="M8,4.5 L8,3"
+        android:strokeColor="#C9A84C"
+        android:strokeWidth="1.1"
+        android:strokeLineCap="round"
+        android:fillColor="@android:color/transparent"/>
+
+    <!-- Top-right -->
+    <path
+        android:pathData="M10.8,5.6 L11.8,4.6"
+        android:strokeColor="#C9A84C"
+        android:strokeWidth="1.1"
+        android:strokeLineCap="round"
+        android:fillColor="@android:color/transparent"/>
+
+    <!-- Top-left -->
+    <path
+        android:pathData="M5.2,5.6 L4.2,4.6"
+        android:strokeColor="#C9A84C"
+        android:strokeWidth="1.1"
+        android:strokeLineCap="round"
+        android:fillColor="@android:color/transparent"/>
+
+    <!-- Right -->
+    <path
+        android:pathData="M13,8 L14.5,8"
+        android:strokeColor="#C9A84C"
+        android:strokeWidth="1.1"
+        android:strokeLineCap="round"
+        android:fillColor="@android:color/transparent"/>
+
+    <!-- Left -->
+    <path
+        android:pathData="M3,8 L1.5,8"
+        android:strokeColor="#C9A84C"
+        android:strokeWidth="1.1"
+        android:strokeLineCap="round"
+        android:fillColor="@android:color/transparent"/>
+
+</vector>

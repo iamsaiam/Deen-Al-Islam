@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="RakatCircle">
+        <item name="android:layout_width">28dp</item>
+        <item name="android:layout_height">28dp</item>
+        <item name="android:layout_marginStart">6dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textColor">#FFFFFF</item> <item name="android:textSize">12sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+
+    <style name="RakatCircle.Farz">
+        <item name="android:background">@drawable/circle_red</item>
+    </style>
+
+    <style name="RakatCircle.Wazib">
+        <item name="android:background">@drawable/circle_orange</item>
+    </style>
+
+    <style name="RakatCircle.Sunnat_Mukadda">
+        <item name="android:background">@drawable/circle_green</item>
+    </style>
+
+    <style name="RakatCircle.Sunnat_Gayere_Mukadda">
+        <item name="android:background">@drawable/circle_skyblue</item>
+    </style>
+
+    <style name="RakatCircle.Nafl">
+        <item name="android:background">@drawable/circle_purple</item>
+    </style>
+
+    <!-- ═════════════════════════════════════════════════════════════ -->
+    <!-- ═════════════════════════════════════════════════════════════ -->
+    <!-- TEXT INPUT STYLES -->
+    <!-- ═════════════════════════════════════════════════════════════ -->
+    <style name="ZakatInputStyle" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">?attr/colorPrimary</item>
+        <item name="boxCornerRadiusTopStart">12dp</item>
+        <item name="boxCornerRadiusTopEnd">12dp</item>
+        <item name="boxCornerRadiusBottomStart">12dp</item>
+        <item name="boxCornerRadiusBottomEnd">12dp</item>
+        <item name="hintTextColor">?attr/colorOnSurfaceVariant</item>
+        <item name="android:textColorHint">?attr/colorOnSurfaceVariant</item>
+    </style>
+
+    <style name="ZakatInputStyleRed" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">?attr/colorError</item>
+        <item name="boxCornerRadiusTopStart">12dp</item>
+        <item name="boxCornerRadiusTopEnd">12dp</item>
+        <item name="boxCornerRadiusBottomStart">12dp</item>
+        <item name="boxCornerRadiusBottomEnd">12dp</item>
+        <item name="hintTextColor">?attr/colorError</item>
+        <item name="android:textColorHint">?attr/colorError</item>
+    </style>
+
+    <!-- ═════════════════════════════════════════════════════════════ -->
+    <!-- ═════════════════════════════════════════════════════════════ -->
+    <!-- DIVIDER STYLES -->
+    <!-- ═════════════════════════════════════════════════════════════ -->
+    <style name="GoldDivider">
+        <item name="android:layout_height">1dp</item>
+        <item name="android:background">?attr/colorTertiary</item>
+
+    </style>
+
+    <!-- ═════════════════════════════════════════════════════════════ -->
+
+    <style name="Divider">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">1dp</item>
+        <item name="android:background">?attr/colorOutline</item>
+        <item name="android:layout_marginTop">4dp</item>
+        <item name="android:layout_marginBottom">4dp</item>
+    </style>
+
+    <style name="RakatRowStyle">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:paddingTop">8dp</item>
+        <item name="android:paddingBottom">8dp</item>
+    </style>
+
+    <style name="RakatNameStyle">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_marginStart">12dp</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="LegendRowStyle">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:paddingTop">6dp</item>
+        <item name="android:paddingBottom">6dp</item>
+    </style>
+
+    <style name="LegendIconStyle">
+        <item name="android:layout_width">64dp</item>
+        <item name="android:layout_height">26dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textSize">10sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:background">@drawable/bg_hijri_pill</item>
+    </style>
+
+    <style name="LegendTextStyle">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginStart">12dp</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">?attr/colorOnSurfaceVariant</item>
+    </style>
+
+    <style name="CircleImage">
+        <item name="cornerSize">50%</item>
+    </style>
+
+</resources>

@@ -1,0 +1,8 @@
+app/src/main/assets/databases/quran.db
+build/
+.gradle/
+app/build/
+app/src/main/assets/databases/quran.db
+*.apk
+*.aab
+*.zip

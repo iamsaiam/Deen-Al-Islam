@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+
+    <!-- Outer Decorative Shape (Rub el Hizb style) -->
+    <path
+        android:fillColor="?attr/colorPrimary"
+        android:fillAlpha="0.08"
+        android:pathData="M24,2L28.5,10L38,10L38,19.5L46,24L38,28.5L38,38L28.5,38L24,46L19.5,38L10,38L10,28.5L2,24L10,19.5L10,10L19.5,10Z" />
+
+    <!-- Main Bordered Star -->
+    <path
+        android:fillColor="?attr/colorSurfaceVariant"
+        android:strokeColor="?attr/colorPrimary"
+        android:strokeWidth="1.5"
+        android:strokeLineJoin="round"
+        android:pathData="M24,7L28.5,13.5L34.5,13.5L34.5,19.5L41,24L34.5,28.5L34.5,34.5L28.5,34.5L24,41L19.5,34.5L13.5,34.5L13.5,28.5L7,24L13.5,19.5L13.5,13.5L19.5,13.5Z" />
+
+    <!-- Center Circle highlight -->
+    <path
+        android:fillColor="?attr/colorPrimary"
+        android:fillAlpha="0.05"
+        android:pathData="M24,18A6,6 0,1 0,24,30A6,6 0,1 0,24,18" />
+
+</vector>

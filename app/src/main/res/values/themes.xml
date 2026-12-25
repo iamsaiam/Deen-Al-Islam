@@ -1,0 +1,77 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Deenova" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Primary Colors -->
+        <item name="colorPrimary">@color/colorPrimaryEmerald</item>
+        <item name="colorOnPrimary">@color/colorOnPrimary</item>
+        <item name="colorPrimaryContainer">@color/colorLightMint</item>
+        <item name="colorOnPrimaryContainer">@color/colorDarkEmerald</item>
+
+        <!-- Secondary Colors -->
+        <item name="colorSecondary">@color/colorMintPrimary</item>
+        <item name="colorOnSecondary">@color/colorOnPrimary</item>
+        <item name="colorSecondaryContainer">@color/colorLightMint</item>
+
+        <!-- Tertiary Colors (Gold) -->
+        <item name="colorTertiary">@color/colorIslamicGold</item>
+        <item name="colorOnTertiary">@color/white</item>
+        <item name="colorTertiaryContainer">@color/colorLightGold</item>
+
+        <!-- Background & Surface -->
+        <item name="android:windowBackground">@color/colorBackground</item>
+        <item name="colorSurface">@color/colorSurface</item>
+        <item name="colorOnSurface">@color/colorTextPrimary</item>
+        <item name="colorSurfaceVariant">@color/colorSurfaceSecondary</item>
+        <item name="colorOnSurfaceVariant">@color/colorTextSecondary</item>
+        <item name="colorOutline">@color/colorDivider</item>
+
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <style name="Theme.Deenova" parent="Base.Theme.Deenova" />
+
+    <!-- Modern Splash Screen Theme -->
+    <style name="Theme.App.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/splash_background</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/splash_daripalla</item>
+        <item name="windowSplashScreenIconBackgroundColor">@android:color/transparent</item>
+        <item name="android:statusBarColor">@color/splash_background</item>
+        <item name="android:navigationBarColor">@color/splash_background</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="postSplashScreenTheme">@style/Theme.Deenova</item>
+    </style>
+
+    <!-- Standard Material bottom navigation: framework owns sizing and typography. -->
+    <style name="TelegramBottomNav" parent="Widget.Material3.BottomNavigationView">
+        <item name="android:background">@android:color/transparent</item>
+        <item name="backgroundTint">@android:color/transparent</item>
+        <item name="itemIconTint">@color/selector_telegram_nav</item>
+        <item name="itemTextColor">@color/selector_telegram_nav</item>
+        <item name="itemRippleColor">?attr/colorControlHighlight</item>
+        <item name="labelVisibilityMode">labeled</item>
+        <item name="itemHorizontalTranslationEnabled">false</item>
+        <item name="itemActiveIndicatorStyle">@style/App.BottomNav.ActiveIndicator</item>
+        <item name="elevation">0dp</item>
+    </style>
+
+    <style name="App.BottomNav.ActiveIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@android:color/transparent</item>
+        <item name="android:width">0dp</item>
+        <item name="android:height">0dp</item>
+    </style>
+
+    <!-- TYPOGRAPHY SYSTEM -->
+    <style name="TextBody" parent="TextAppearance.Material3.BodyLarge">
+        <item name="android:textColor">@color/colorTextSecondary</item>
+        <item name="android:textSize">@dimen/text_body</item>
+    </style>
+
+    <style name="TextCaption" parent="TextAppearance.Material3.LabelSmall">
+        <item name="android:textColor">@color/colorTextMuted</item>
+        <item name="android:textSize">@dimen/text_caption</item>
+    </style>
+
+</resources>

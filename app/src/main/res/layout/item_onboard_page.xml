@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Background will be set programmatically -->
+    <View
+        android:id="@+id/onboardBg"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+
+    <!-- Center content -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:paddingHorizontal="32dp"
+        android:paddingTop="56dp"
+        android:paddingBottom="120dp">
+
+        <!-- Large Arabic Text (For Page 1) -->
+        <TextView
+            android:id="@+id/tvLargeArabic"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="الله"
+            android:textColor="@color/onboarding_accent"
+            android:textSize="110sp"
+            android:fontFamily="serif"
+            android:visibility="gone"
+            android:layout_marginBottom="32dp"/>
+
+        <!-- Focused illustration area -->
+        <FrameLayout
+            android:id="@+id/onboardIconContainer"
+            android:layout_width="168dp"
+            android:layout_height="168dp"
+            android:layout_marginBottom="32dp">
+
+            <ImageView
+                android:id="@+id/onboardIcon"
+                android:layout_width="112dp"
+                android:layout_height="112dp"
+                android:layout_gravity="center"
+                android:src="@drawable/ic_crescent"/>
+        </FrameLayout>
+
+        <!-- Arabic/decorative text -->
+        <TextView
+            android:id="@+id/onboardArabicText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="بِسْمِ اللّٰهِ الرَّحْمَنِ الرَّحِيمِ"
+            android:textColor="@color/onboarding_accent"
+            android:textSize="18sp"
+            android:fontFamily="serif"
+            android:layout_marginBottom="14dp"
+            android:letterSpacing="0.05"/>
+
+        <!-- Title -->
+        <TextView
+            android:id="@+id/onboardTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Deen Al Islam"
+            android:textColor="@color/onboarding_text_primary"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="12dp"
+            android:letterSpacing="-0.01"/>
+
+        <!-- Divider line (modern) -->
+        <View
+            android:layout_width="60dp"
+            android:layout_height="3dp"
+            android:background="@color/onboarding_gold"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Subtitle -->
+        <TextView
+            android:id="@+id/onboardSubtitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Complete companion for Islamic lifestyle"
+            android:textColor="@color/onboarding_text_secondary"
+            android:textSize="16sp"
+            android:gravity="center"
+            android:lineSpacingExtra="4dp"
+            android:maxLines="3"/>
+
+    </LinearLayout>
+
+</FrameLayout>

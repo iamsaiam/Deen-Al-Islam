@@ -1,0 +1,54 @@
+<resources>
+    <string name="app_name">Deen Islam</string>
+    <string name="deen_al_islam">Deen Al Islam</string>
+
+    <!-- Zakat Calculation Strings -->
+    <string name="history">Zakat History</string>
+    <string name="calculate">Calculate</string>
+    <string name="save_calculation">Save Calculation</string>
+
+    <!-- AdMob & Meta IDs -->
+    <string name="admob_APP_ID">ca-app-pub-5917787561927137~5580431019</string>
+    <string name="admob_BANNER_UNIT_ID">ca-app-pub-5917787561927137/1547428065</string>
+    <string name="admob_INTERSTITIAL_UNIT_ID">ca-app-pub-5917787561927137/1891877142</string>
+    <string name="show_admob_ad">ON</string>
+    <string name="admob_native_unit_id">ca-app-pub-5917787561927137/5357117464</string>
+
+    <!-- Islamic Name Guidance (Bengali) -->
+    <string name="importance_text">ইসলামে সুন্দর ও অর্থপূর্ণ নাম রাখার গুরুত্ব অপরিসীম। একটি সুন্দর নাম মানুষের ব্যক্তিত্বের প্রতিফলন ঘটায় এবং পরকালে এর সুফল পাওয়া যায়।</string>
+    <string name="after_birth_duties">শিশুর জন্মের পর তার কানে আজান দেওয়া, তাহনিক করা, সপ্তম দিনে আকিকা দেওয়া ও সুন্দর নাম রাখা অন্যতম প্রধান দায়িত্ব।</string>
+    <string name="aqiqah_importance">আকিকা করা সুন্নতে মুয়াক্কাদাহ। এটি আল্লাহর শুকরিয়া আদায় এবং শিশুর বিপদ-আপদ থেকে মুক্তির মাধ্যম হিসেবে কাজ করে।</string>
+    <string name="good_child_duties">সন্তানকে দ্বীনি শিক্ষায় শিক্ষিত করা এবং সৎ আদর্শে গড়ে তোলা প্রত্যেক বাবা-মায়ের আবশ্যিক কর্তব্য।</string>
+    <string name="naming_guidelines">নাম রাখার ক্ষেত্রে আল্লাহর গুণবাচক নাম বা অর্থবহ সুন্দর নাম নির্বাচন করা উচিত। নিরর্থক বা ইসলাম পরিপন্থী নাম বর্জন করা জরুরি।</string>
+
+    <!-- Qibla Finder Strings -->
+    <string name="qibla_finder">Qibla Finder</string>
+    <string name="qibla_rotate_hint">Slowly rotate your phone to align the needle</string>
+    <string name="qibla_detecting_location">Detecting location&#8230;</string>
+    <string name="qibla_bearing">Bearing</string>
+    <string name="qibla_distance">Distance</string>
+    <string name="qibla_sensor_unsupported">This device does not support compass sensors!</string>
+    <string name="qibla_aligned">Perfect! You are facing Qibla</string>
+    <string name="qibla_finding">Keep rotating to find Qibla</string>
+
+    <!-- Masjid Finder Strings -->
+    <!-- Settings Strings -->
+    <string name="language">Language</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="premium_coming_soon">Premium features are coming soon.</string>
+    <string name="premium_active">Premium is already active.</string>
+    <string name="about">About</string>
+    <string name="legal">LEGAL</string>
+    <string name="exact_alarm_title">Exact Alarm Permission</string>
+    <string name="exact_alarm_desc">To receive prayer notifications exactly on time, the app needs \'Exact Alarm\' permission. Would you like to enable it in Settings?</string>
+
+    <!-- Splash Screen Strings -->
+    <string name="from">FROM</string>
+    <string name="aroet">AROET</string>
+
+    <!-- Tasbih Strings -->
+    <string name="rounds">ROUNDS</string>
+    <string name="home">Home</string>
+    <string name="allahu_wordmark">الله</string>
+    <string name="asmaul_husna_wordmark">ﷲ</string>
+</resources>

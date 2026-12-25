@@ -1,0 +1,7 @@
+<resources>
+    <!-- Uses the app's registered AdMob units; the developer device is configured as a test device. -->
+    <string name="admob_APP_ID">ca-app-pub-5917787561927137~5580431019</string>
+    <string name="admob_BANNER_UNIT_ID">ca-app-pub-5917787561927137/1547428065</string>
+    <string name="admob_INTERSTITIAL_UNIT_ID">ca-app-pub-5917787561927137/1891877142</string>
+    <string name="admob_native_unit_id">ca-app-pub-5917787561927137/5357117464</string>
+</resources>

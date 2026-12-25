@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="50dp"
+    android:layout_height="wrap_content"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:layout_marginEnd="4dp"
+    android:paddingVertical="6dp"
+    android:paddingHorizontal="1dp"
+    android:background="@android:color/transparent">
+
+    <ImageView
+        android:id="@+id/ivPrayerIcon"
+        android:layout_width="21dp"
+        android:layout_height="21dp"
+        android:src="@drawable/ic_prayer_sun_partial"
+        app:tint="@color/brand_accent"
+        android:alpha="0.92" />
+
+    <TextView
+        android:id="@+id/tvPrayerName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="3dp"
+        android:fontFamily="sans-serif-medium"
+        android:text="Fajr"
+        android:textColor="@color/colorTextSecondary"
+        android:textSize="10sp" />
+
+    <TextView
+        android:id="@+id/tvPrayerTime"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="1dp"
+        android:fontFamily="sans-serif-medium"
+        android:text="05:12 AM"
+        android:textColor="@color/brand_primary_dark"
+        android:textSize="11sp" />
+
+</LinearLayout>

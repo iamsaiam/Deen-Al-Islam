@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <path
+        android:fillColor="#000000"
+        android:pathData="M12,2C10.34,2 8.78,2.5 7.5,3.36C10.14,4.24 12,6.79 12,9.75C12,13.75 8.75,17 4.75,17C4.17,17 3.6,16.93 3.05,16.8C4.77,19.9 8.06,22 11.75,22C17.13,22 21.5,17.63 21.5,12.25C21.5,7.03 17.52,2.73 12,2Z"/>
+</vector>
